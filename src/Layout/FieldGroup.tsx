@@ -15,7 +15,7 @@ function FieldGroup({
       <legend className={`${srOnly ? "sr-only" : ""}`}>
         {!srOnly ? <LabelText text={legend} /> : legend}
       </legend>
-      <div className="flex flex-col gap-300 sm:flex-row sm:gap-200">
+      <div className="grid grid-cols-1 gap-300 sm:grid-cols-2 sm:flex-row sm:gap-200">
         {children}
       </div>
     </fieldset>

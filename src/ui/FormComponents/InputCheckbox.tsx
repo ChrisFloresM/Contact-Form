@@ -5,7 +5,7 @@ import type { FormBodyProps } from "../../Layout/FormBody.tsx";
 function InputCheckbox({ register, errors, isConsentChecked }: FormBodyProps) {
   const errorPresent = errors.consent?.type === "required";
   return (
-    <div className="space-y-100">
+    <div className="grid space-y-100">
       <label
         htmlFor="check-consent"
         className="flex items-center gap-100 hover:cursor-pointer"
